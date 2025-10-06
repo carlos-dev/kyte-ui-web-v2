@@ -15,7 +15,7 @@ export const GraphikDemo: React.FC = () => {
         Graphik Font Family
       </h1>
 
-      <p className="text-lg font-normal mb-8 text-secondary max-w-2xl">
+      <p className="text-lg font-normal mb-8 text-secondary">
         Uma fonte moderna e versátil, com 9 pesos diferentes e suporte completo
         a itálico. Perfeita para interfaces digitais e sistemas de design.
       </p>

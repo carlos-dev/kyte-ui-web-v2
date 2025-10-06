@@ -48,7 +48,7 @@ export const HeadingExamples: Story = {
     <div style={{ padding: "40px", fontFamily: "var(--font-family-default)" }}>
       <h1
         style={{
-          fontSize: "var(--font-size-7xl)",
+          fontSize: "var(--text-7xl)",
           fontWeight: "var(--font-weight-black)",
           margin: "0 0 16px 0",
           color: "var(--color-text-primary)",
@@ -59,7 +59,7 @@ export const HeadingExamples: Story = {
 
       <h2
         style={{
-          fontSize: "var(--font-size-6xl)",
+          fontSize: "var(--text-6xl)",
           fontWeight: "var(--font-weight-bold)",
           margin: "0 0 16px 0",
           color: "var(--color-text-primary)",
@@ -70,7 +70,7 @@ export const HeadingExamples: Story = {
 
       <h3
         style={{
-          fontSize: "var(--font-size-5xl)",
+          fontSize: "var(--text-5xl)",
           fontWeight: "var(--font-weight-semibold)",
           margin: "0 0 16px 0",
           color: "var(--color-text-primary)",
@@ -81,7 +81,7 @@ export const HeadingExamples: Story = {
 
       <h4
         style={{
-          fontSize: "var(--font-size-4xl)",
+          fontSize: "var(--text-4xl)",
           fontWeight: "var(--font-weight-semibold)",
           margin: "0 0 16px 0",
           color: "var(--color-text-primary)",
@@ -92,7 +92,7 @@ export const HeadingExamples: Story = {
 
       <h5
         style={{
-          fontSize: "var(--font-size-3xl)",
+          fontSize: "var(--text-3xl)",
           fontWeight: "var(--font-weight-medium)",
           margin: "0 0 16px 0",
           color: "var(--color-text-primary)",
@@ -103,7 +103,7 @@ export const HeadingExamples: Story = {
 
       <h6
         style={{
-          fontSize: "var(--font-size-2xl)",
+          fontSize: "var(--text-2xl)",
           fontWeight: "var(--font-weight-medium)",
           margin: "0 0 24px 0",
           color: "var(--color-text-primary)",
@@ -114,7 +114,7 @@ export const HeadingExamples: Story = {
 
       <p
         style={{
-          fontSize: "var(--font-size-base)",
+          fontSize: "var(--text-base)",
           fontWeight: "var(--font-weight-normal)",
           margin: "0 0 16px 0",
           color: "var(--color-text-primary)",
@@ -129,7 +129,7 @@ export const HeadingExamples: Story = {
 
       <p
         style={{
-          fontSize: "var(--font-size-sm)",
+          fontSize: "var(--text-sm)",
           color: "var(--color-text-secondary)",
           margin: 0,
           maxWidth: "600px",

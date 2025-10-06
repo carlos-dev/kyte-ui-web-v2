@@ -59,7 +59,7 @@ export const ResponsiveTypographyDemo: React.FC<
             <div className="flex-1">
               <div
                 className="font-normal text-primary mb-1"
-                style={{ fontSize: `var(--font-size-${size})` }}
+                style={{ fontSize: `var(--text-${size})` }}
               >
                 {text} ({size})
               </div>

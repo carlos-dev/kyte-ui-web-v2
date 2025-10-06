@@ -26,7 +26,7 @@ export const FontWeights: Story = {
     <div style={{ padding: "20px", fontFamily: "var(--font-family-default)" }}>
       <h2
         style={{
-          fontSize: "var(--font-size-9)",
+          fontSize: "var(--text-7xl)",
           fontWeight: "var(--font-weight-bold)",
           marginBottom: "24px",
         }}
@@ -37,7 +37,7 @@ export const FontWeights: Story = {
       <div style={{ display: "grid", gap: "20px" }}>
         <div
           style={{
-            fontSize: "var(--font-size-8)",
+            fontSize: "var(--text-6xl)",
             fontWeight: "var(--font-weight-thin)",
           }}
         >
@@ -45,7 +45,7 @@ export const FontWeights: Story = {
         </div>
         <div
           style={{
-            fontSize: "var(--font-size-8)",
+            fontSize: "var(--text-6xl)",
             fontWeight: "var(--font-weight-extralight)",
           }}
         >
@@ -53,7 +53,7 @@ export const FontWeights: Story = {
         </div>
         <div
           style={{
-            fontSize: "var(--font-size-8)",
+            fontSize: "var(--text-6xl)",
             fontWeight: "var(--font-weight-light)",
           }}
         >
@@ -61,7 +61,7 @@ export const FontWeights: Story = {
         </div>
         <div
           style={{
-            fontSize: "var(--font-size-8)",
+            fontSize: "var(--text-6xl)",
             fontWeight: "var(--font-weight-normal)",
           }}
         >
@@ -69,7 +69,7 @@ export const FontWeights: Story = {
         </div>
         <div
           style={{
-            fontSize: "var(--font-size-8)",
+            fontSize: "var(--text-6xl)",
             fontWeight: "var(--font-weight-medium)",
           }}
         >
@@ -77,7 +77,7 @@ export const FontWeights: Story = {
         </div>
         <div
           style={{
-            fontSize: "var(--font-size-8)",
+            fontSize: "var(--text-6xl)",
             fontWeight: "var(--font-weight-semibold)",
           }}
         >
@@ -85,7 +85,7 @@ export const FontWeights: Story = {
         </div>
         <div
           style={{
-            fontSize: "var(--font-size-8)",
+            fontSize: "var(--text-6xl)",
             fontWeight: "var(--font-weight-bold)",
           }}
         >
@@ -93,7 +93,7 @@ export const FontWeights: Story = {
         </div>
         <div
           style={{
-            fontSize: "var(--font-size-8)",
+            fontSize: "var(--text-6xl)",
             fontWeight: "var(--font-weight-extrabold)",
           }}
         >
@@ -101,7 +101,7 @@ export const FontWeights: Story = {
         </div>
         <div
           style={{
-            fontSize: "var(--font-size-8)",
+            fontSize: "var(--text-6xl)",
             fontWeight: "var(--font-weight-black)",
           }}
         >
@@ -117,7 +117,7 @@ export const ItalicVariations: Story = {
     <div style={{ padding: "20px", fontFamily: "var(--font-family-default)" }}>
       <h2
         style={{
-          fontSize: "var(--font-size-9)",
+          fontSize: "var(--text-6xl)",
           fontWeight: "var(--font-weight-bold)",
           marginBottom: "24px",
         }}
@@ -128,7 +128,7 @@ export const ItalicVariations: Story = {
       <div style={{ display: "grid", gap: "16px" }}>
         <div
           style={{
-            fontSize: "var(--font-size-7)",
+            fontSize: "var(--text-5xl)",
             fontWeight: "var(--font-weight-light)",
             fontStyle: "italic",
           }}
@@ -137,7 +137,7 @@ export const ItalicVariations: Story = {
         </div>
         <div
           style={{
-            fontSize: "var(--font-size-7)",
+            fontSize: "var(--text-5xl)",
             fontWeight: "var(--font-weight-normal)",
             fontStyle: "italic",
           }}
@@ -146,7 +146,7 @@ export const ItalicVariations: Story = {
         </div>
         <div
           style={{
-            fontSize: "var(--font-size-7)",
+            fontSize: "var(--text-5xl)",
             fontWeight: "var(--font-weight-medium)",
             fontStyle: "italic",
           }}
@@ -155,7 +155,7 @@ export const ItalicVariations: Story = {
         </div>
         <div
           style={{
-            fontSize: "var(--font-size-7)",
+            fontSize: "var(--text-5xl)",
             fontWeight: "var(--font-weight-semibold)",
             fontStyle: "italic",
           }}
@@ -164,7 +164,7 @@ export const ItalicVariations: Story = {
         </div>
         <div
           style={{
-            fontSize: "var(--font-size-7)",
+            fontSize: "var(--text-5xl)",
             fontWeight: "var(--font-weight-bold)",
             fontStyle: "italic",
           }}

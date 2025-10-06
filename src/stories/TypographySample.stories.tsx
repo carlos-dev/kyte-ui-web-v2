@@ -46,8 +46,6 @@ const meta: Meta<typeof TypographySample> = {
         "medium",
         "semibold",
         "bold",
-        "extrabold",
-        "black",
       ],
       description: "Peso da fonte Graphik",
     },

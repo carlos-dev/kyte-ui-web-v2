@@ -47,7 +47,7 @@ export const AllSpacingTokens: Story = {
       <div>
         <h2
           style={{
-            fontSize: "var(--font-size-2xl)",
+            fontSize: "var(--text-2xl)",
             fontWeight: "var(--font-weight-bold)",
             marginBottom: "16px",
             color: "var(--color-text-primary)",
@@ -66,7 +66,7 @@ export const AllSpacingTokens: Story = {
                 style={{
                   minWidth: "60px",
                   textAlign: "right",
-                  fontSize: "var(--font-size-xs)",
+                  fontSize: "var(--text-xs)",
                   fontFamily: "var(--font-family-mono)",
                   color: "var(--color-text-secondary)",
                 }}
@@ -85,7 +85,7 @@ export const AllSpacingTokens: Story = {
       <div>
         <h2
           style={{
-            fontSize: "var(--font-size-2xl)",
+            fontSize: "var(--text-2xl)",
             fontWeight: "var(--font-weight-bold)",
             marginBottom: "16px",
             color: "var(--color-text-primary)",
@@ -104,7 +104,7 @@ export const AllSpacingTokens: Story = {
                 style={{
                   minWidth: "60px",
                   textAlign: "right",
-                  fontSize: "var(--font-size-xs)",
+                  fontSize: "var(--text-xs)",
                   fontFamily: "var(--font-family-mono)",
                   color: "var(--color-text-secondary)",
                 }}

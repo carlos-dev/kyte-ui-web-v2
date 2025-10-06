@@ -72,7 +72,7 @@ export const BorderRadiusShowcase: Story = {
       <div>
         <h2
           style={{
-            fontSize: "var(--font-size-8)",
+            fontSize: "var(--text-8)",
             fontWeight: "var(--font-weight-bold)",
             marginBottom: "16px",
             color: "var(--color-text-primary)",
@@ -86,7 +86,7 @@ export const BorderRadiusShowcase: Story = {
       <div>
         <h2
           style={{
-            fontSize: "var(--font-size-8)",
+            fontSize: "var(--text-8)",
             fontWeight: "var(--font-weight-bold)",
             marginBottom: "16px",
             color: "var(--color-text-primary)",
@@ -101,7 +101,7 @@ export const BorderRadiusShowcase: Story = {
       <div>
         <h2
           style={{
-            fontSize: "var(--font-size-8)",
+            fontSize: "var(--text-8)",
             fontWeight: "var(--font-weight-bold)",
             marginBottom: "16px",
             color: "var(--color-text-primary)",
@@ -119,7 +119,7 @@ export const BorderRadiusShowcase: Story = {
               color: "white",
               border: "none",
               borderRadius: "8px", // radius-8 do Figma
-              fontSize: "var(--font-size-5)",
+              fontSize: "var(--text-5)",
               fontWeight: "var(--font-weight-medium)",
               cursor: "pointer",
             }}
@@ -137,13 +137,13 @@ export const BorderRadiusShowcase: Story = {
               maxWidth: "200px",
             }}
           >
-            <h4 style={{ margin: "0 0 8px 0", fontSize: "var(--font-size-5)" }}>
+            <h4 style={{ margin: "0 0 8px 0", fontSize: "var(--text-5)" }}>
               Card
             </h4>
             <p
               style={{
                 margin: 0,
-                fontSize: "var(--font-size-4)",
+                fontSize: "var(--text-4)",
                 color: "var(--color-text-secondary)",
               }}
             >
@@ -161,7 +161,7 @@ export const BorderRadiusShowcase: Story = {
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
-              fontSize: "var(--font-size-5)",
+              fontSize: "var(--text-5)",
               fontWeight: "var(--font-weight-bold)",
               color: "var(--color-text-primary)",
             }}
