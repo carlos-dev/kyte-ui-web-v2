@@ -1,0 +1,291 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Graphik";
+  src: url("./assets/fonts/Graphik-Light-Trial.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("./assets/fonts/Graphik-LightItalic-Trial.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("./assets/fonts/Graphik-Regular-Trial.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("./assets/fonts/Graphik-RegularItalic-Trial.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("./assets/fonts/Graphik-Medium-Trial.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("./assets/fonts/Graphik-MediumItalic-Trial.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("./assets/fonts/Graphik-Semibold-Trial.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("./assets/fonts/Graphik-SemiboldItalic-Trial.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("./assets/fonts/Graphik-Bold-Trial.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("./assets/fonts/Graphik-BoldItalic-Trial.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+}
+
+@theme {
+  --color-neutral-white: #ffffff;
+  --color-neutral-black: #101010;
+
+  --color-blue-500: #4286f4;
+
+  --color-blue-gray-50: #f7f7f8;
+  --color-blue-gray-100: #eff1f3;
+  --color-blue-gray-200: #e8e9ea;
+  --color-blue-gray-300: #D9D0CE2;
+  --color-blue-gray-400: #a9b1be;
+  --color-blue-gray-500: #808c9e;
+  --color-blue-gray-600: #535d6e;
+  --color-blue-gray-700: #444e5e;
+  --color-blue-gray-800: #363f4d;
+  --color-blue-gray-900: #2a323f;
+
+  --color-primary-ultralight: #a8e6cf;
+  --color-primary-light: #68d391;
+  --color-primary-medium: #38a169;
+  --color-primary-dark: #276749;
+  --color-primary-ultradark: #1a202c;
+  --color-primary-default: #2dd2ad;
+  --color-primary-hover: #1f8f75;
+  --color-primary-container: #d5f6ee;
+
+  /* Design System Layer Colors */
+  --color-surface-light: rgba(21, 24, 30, 0.04);
+  --color-surface-hover: rgba(21, 24, 30, 0.08);
+  --color-text-primary-layer: rgba(21, 24, 30, 0.8);
+  --color-text-disabled: rgba(21, 24, 30, 0.24);
+  --color-border-default: rgba(21, 24, 30, 0.8);
+  --color-border-disabled: rgba(21, 24, 30, 0.24);
+
+  --color-accent-medium: #f6e05e;
+
+  /* Typography */
+  --font-family-default: "Graphik";
+  --font-family-system: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-family-mono: SFMono-Regular, Consolas, "Liberation Mono", Menlo,
+    monospace;
+
+  /* Typography - Font Sizes Responsivos */
+  --text-4xs: 8.1px;
+  --text-3xs: 9.9px;
+  --text-2xs: 10.8px;
+  --text-xs: 11.7px;
+  --text-sm: 12.6px;
+  --text-base: 14.4px;
+  --text-lg: 16.2px;
+  --text-xl: 18px;
+  --text-2xl: 19.8px;
+  --text-3xl: 21.6px;
+  --text-4xl: 25.2px;
+  --text-5xl: 28.8px;
+  --text-6xl: 32.4px;
+  --text-7xl: 43.2px;
+
+  --font-weight-thin: 100;
+  --font-weight-extralight: 200;
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --font-weight-black: 900;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+  --spacing-3xl: 64px;
+
+  /* Border Radius - Semânticos */
+  --radius-none: 0px;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 10000px;
+
+  /* Theme Colors - Light Theme */
+  --color-background: #ffffff;
+  --color-foreground: #1a1a1a;
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #6b7280;
+  --color-text-muted: #9ca3af;
+  --color-border: #e5e7eb;
+  --color-border-hover: #d1d5db;
+  --color-card-bg: #ffffff;
+  --color-card-border: #f3f4f6;
+}
+
+@layer base {
+  /* Dark Theme */
+  @media (prefers-color-scheme: dark) {
+    --color-background: #0f0f0f;
+    --color-foreground: #ffffff;
+    --color-text-primary: #ffffff;
+    --color-text-secondary: #a1a1aa;
+    --color-text-muted: #71717a;
+    --color-border: #27272a;
+    --color-border-hover: #3f3f46;
+    --color-card-bg: #18181b;
+    --color-card-border: #27272a;
+  }
+
+  /* Force light theme class */
+  .light {
+    --color-background: #ffffff;
+    --color-foreground: #1a1a1a;
+    --color-text-primary: #1a1a1a;
+    --color-text-secondary: #6b7280;
+    --color-text-muted: #9ca3af;
+    --color-border: #e5e7eb;
+    --color-border-hover: #d1d5db;
+    --color-card-bg: #ffffff;
+    --color-card-border: #f3f4f6;
+  }
+
+  /* Force dark theme class */
+  .dark {
+    --color-background: #0f0f0f;
+    --color-foreground: #ffffff;
+    --color-text-primary: #ffffff;
+    --color-text-secondary: #a1a1aa;
+    --color-text-muted: #71717a;
+    --color-border: #27272a;
+    --color-border-hover: #3f3f46;
+    --color-card-bg: #18181b;
+    --color-card-border: #27272a;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    font-family: var(--font-family-default), var(--font-family-system);
+    line-height: 1.5;
+    font-weight: 400;
+  }
+
+  /* Responsive Typography - Breakpoint md (768px+) */
+  @media (min-width: 768px) {
+    :root {
+      --text-size-4xs: 8.5px;
+      --text-size-3xs: 10.5px;
+      --text-size-2xs: 11.5px;
+      --text-size-xs: 12.5px;
+      --text-size-sm: 13.5px;
+      --text-size-base: 15px;
+      --text-size-lg: 17px;
+      --text-size-xl: 19px;
+      --text-size-2xl: 21px;
+      --text-size-3xl: 23px;
+      --text-size-4xl: 27px;
+      --text-size-5xl: 30px;
+      --text-size-6xl: 34px;
+      --text-size-7xl: 46px;
+    }
+  }
+
+  /* Responsive Typography - Breakpoint lg (1500px+) */
+  @media (min-width: 1500px) {
+    :root {
+      --text-size-4xs: 9.9px;
+      --text-size-3xs: 12.1px;
+      --text-size-2xs: 13.2px;
+      --text-size-xs: 14.3px;
+      --text-size-sm: 15.4px;
+      --text-size-base: 17.6px;
+      --text-size-lg: 19.8px;
+      --text-size-xl: 22px;
+      --text-size-2xl: 24.2px;
+      --text-size-3xl: 26.4px;
+      --text-size-4xl: 30.8px;
+      --text-size-5xl: 35.2px;
+      --text-size-6xl: 39.6px;
+      --text-size-7xl: 52.8px;
+    }
+  }
+}
+
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
